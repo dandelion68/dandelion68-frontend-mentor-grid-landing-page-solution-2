@@ -1,0 +1,167 @@
+/* resets */
+
+body{
+    margin: 0;
+}
+
+/* end of resets */
+
+p {
+    display: block;
+}
+body{
+    background-color: hsl(228, 99%, 58%);
+}
+.div1{
+    position: relative;
+    border: 0.0625rem, solid, white;
+    padding: 3.125rem;
+}
+
+h1{
+    display: inline;
+    color: white;
+    margin-bottom: 50px;
+}
+
+.row{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: none;
+}
+.row2{
+    display: flex;
+    flex-direction: column;
+    margin-top: none;
+    margin-bottom: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    position: relative;
+    bottom: 40px;
+    right: 40px;
+}
+
+
+@media(min-width: 33.25rem){
+    .container{
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-around;
+        margin-bottom: 50px;
+    }
+h2{
+    padding-top: 3px;
+    padding-right: 6px;
+    position: relative;
+    bottom: 130px;
+    left: 75px;
+}
+
+h4{
+    position: relative;
+    bottom: 50px;
+}
+
+p{
+    position: relative;
+    bottom: 60px;
+}
+
+img{
+    position: relative;
+    bottom: 40px;
+    right: 40px;
+}
+
+.row2{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.0625rem;
+}
+.content{
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 6.25rem;
+}
+.main-content{
+    margin: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    max-width: 62.25rem;
+}
+.row{
+    display: flex;
+    flex-direction: column;
+}
+.div1{ 
+    border: 0.0625rem, solid, white;
+    padding: 3.125rem;
+    height: 10.625rem;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}
+
+@media(min-width: 55.25rem){
+    h2{
+        padding-top: 3px;
+        padding-right: 6px;
+        position: relative;
+        bottom: 125px;
+        left: 200px;
+    }
+}
+
+@media(max-width: 150px){
+    p {
+        margin-left: none;
+        padding-left: none;
+        position: relative;
+        right: 10px;
+    }
+}
+
+@media(max-width: 100px){
+    h4{
+        position: relative;
+        right: 45px;
+    }
+    .p{
+        position: relative;
+        right: 45px;
+    }
+    .paragraph{
+        position: relative;
+        left: 30px;
+    }
+
+    .div1{
+        border: 0.0625rem, solid, white;
+        padding: 3.125rem;
+        position: relative;
+        left: 20px;
+    }
+
+    h1{
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    h2{
+        position: relative;
+        right: 10px;
+    }
+}
